@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "id": "3afb",
+      "title": "PRODUTO 500"
+    },
+    {
+      "id": "d276",
+      "title": "gALO"
+    },
+    {
+      "id": "2770",
+      "title": "Galo 2013"
+    },
+    {
+      "id": "2210",
+      "title": "olá"
+    },
+    {
+      "id": "8921",
+      "title": "galo 2013"
+    },
+    {
+      "id": "0337",
+      "title": "galo 2014"
+    },
+    {
+      "id": "9da6",
+      "title": "galo 2021"
+    },
+    {
+      "id": "5d1c",
+      "title": "galo 2026"
+    }
+  ]
+}

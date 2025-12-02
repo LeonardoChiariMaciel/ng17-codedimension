@@ -1,0 +1,10 @@
+<mat-card appearance="outlined">
+  <mat-card-header>
+    <mat-card-title>{{product().title}}</mat-card-title>
+    <mat-card-subtitle>{{product().id}}</mat-card-subtitle>
+  </mat-card-header>
+  <mat-card-actions>
+    <button matButton (click)="onEdit()">Editar</button>
+    <button matButton (click)="onDelete()">Deletar</button>
+  </mat-card-actions>
+</mat-card>
